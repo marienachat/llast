@@ -1,0 +1,16 @@
+solid outlet
+  facet normal 1.000000e+00 -7.285339e-05 0.000000e+00
+    outer loop
+      vertex   1.416576e+03 -7.582396e+01 -9.450000e+02
+      vertex   1.416576e+03 -7.582396e+01 -9.650000e+02
+      vertex   1.416577e+03 -6.873953e+01 -9.450000e+02
+    endloop
+  endfacet
+  facet normal 1.000000e+00 -7.285339e-05 0.000000e+00
+    outer loop
+      vertex   1.416577e+03 -6.873953e+01 -9.450000e+02
+      vertex   1.416576e+03 -7.582396e+01 -9.650000e+02
+      vertex   1.416577e+03 -6.873953e+01 -9.650000e+02
+    endloop
+  endfacet
+endsolid outlet
